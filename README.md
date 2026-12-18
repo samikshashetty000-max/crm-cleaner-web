@@ -21,7 +21,7 @@ This is the web companion to [crm-data-cleaner](https://github.com/samikshashett
 
 ## Stack
 
-React 19, TypeScript, Vite, Vitest with Testing Library, oxlint, and PapaParse for RFC 4180 CSV parsing. GitHub Actions runs lint, type check, tests and build on every push and pull request, then deploys `main` to GitHub Pages.
+React 19, TypeScript, Vite, Vitest with Testing Library, oxlint, and PapaParse for RFC 4180 CSV parsing. GitHub Actions runs lint, type check, tests and build on every push and pull request, then publishes the build of `main` to the `gh-pages` branch, which GitHub Pages serves.
 
 ```
 src/
